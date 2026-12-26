@@ -1,0 +1,9 @@
+{
+  "versionName": "4.11",
+  "versionCode": 16,
+  "forceUpdate": false,
+  "changelog": "PyeStream initial rebrand",
+  "downloadUrl": "",
+  "name": "PyeStream",
+  "packageName": "com.shoaib.pystream"
+}
